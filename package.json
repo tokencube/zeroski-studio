@@ -1,0 +1,32 @@
+{
+  "name": "zeroski-studio",
+  "version": "0.0.1",
+  "description": "Zeroski Studio — local web playground + API key wizard for Zero.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "echo 'TODO: vite dev'",
+    "build": "echo 'TODO: vite build'",
+    "preview": "echo 'TODO: vite preview'"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "author": "Zhanjun <zhanjun@gmail.com>",
+  "homepage": "https://github.com/tokencube/zeroski-studio",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tokencube/zeroski-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tokencube/zeroski-studio/issues"
+  },
+  "keywords": [
+    "zero",
+    "zeroski",
+    "studio",
+    "playground",
+    "apikey"
+  ]
+}
